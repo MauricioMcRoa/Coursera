@@ -1,0 +1,88 @@
+body {
+  color: #2b1d16;
+  background-color: #fff;
+  font-size: 16px;
+}
+
+/* Barra de navegación */
+.navbar-default {
+  background-color: #8c2f1b;
+  border: 0;
+}
+.navbar-brand {
+  height: 70px;
+  line-height: 40px;
+  font-size: 26px;
+  font-weight: bold;
+}
+.navbar-default .navbar-brand,
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus {
+  color: #fff;
+}
+
+/* Botón de 3 barras */
+.navbar-toggle {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+.navbar-default .navbar-toggle {
+  border-color: #fff;
+}
+.navbar-default .navbar-toggle .icon-bar {
+  width: 26px;
+  height: 3px;
+  background-color: #fff;
+}
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+  background-color: #6e2313;
+}
+
+/* Título y sección */
+
+.row {
+  padding: 20px;
+  background-color: #f6dfb3;
+  float: left;
+  width: 100%;
+}
+
+h1 {
+  font-weight: bold;
+  margin: 10px 0 25px;
+}
+.menu-section {
+  min-height: 1000px;
+  padding: 5px 20px 20px;
+  background-color: #f6dfb3;
+}
+.menu-section h2 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Menú desplegable: solo móvil (xs) */
+@media (max-width: 767px) {
+  .navbar-default .navbar-collapse {
+    padding: 0;
+    border-color: #6e2313;
+  }
+  .navbar-default .navbar-nav {
+    margin: 0;
+    text-align: center;
+    background-color: #f2a93b;
+  }
+  .navbar-default .navbar-nav > li + li {
+    border-top: 1px solid #8c2f1b;
+  }
+  .navbar-default .navbar-nav > li > a {
+    color: #2b1d16;
+    font-weight: bold;
+  }
+  .navbar-default .navbar-nav > li > a:hover,
+  .navbar-default .navbar-nav > li > a:focus {
+    color: #fff;
+    background-color: #6e2313;
+  }
+}
